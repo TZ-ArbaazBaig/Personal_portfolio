@@ -80,13 +80,13 @@ export default function Contact() {
                                 </div>
                             </div>
 
-                            <div className="mt-12 flex items-center gap-8">
-                                <Link href="https://github.com/TZ-ArbaazBaig" target="_blank" className="text-muted-foreground hover:text-primary transition-colors active:scale-95">
+                            <div className="mt-12 flex items-center gap-8 relative z-20">
+                                <a href="https://github.com/TZ-ArbaazBaig" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary transition-colors active:scale-95">
                                     <Github className="w-6 h-6" />
-                                </Link>
-                                <Link href="https://www.linkedin.com/in/arbaaz-baig-84b0782a6/" target="_blank" className="text-muted-foreground hover:text-primary transition-colors active:scale-95">
+                                </a>
+                                <a href="https://www.linkedin.com/in/arbaaz-baig-84b0782a6/" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary transition-colors active:scale-95">
                                     <Linkedin className="w-6 h-6" />
-                                </Link>
+                                </a>
                             </div>
                         </motion.div>
                     </div>

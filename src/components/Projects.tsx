@@ -10,6 +10,16 @@ import PhoneMockup from "./PhoneMockup";
 
 const projects = [
     {
+        title: "InterviewPrep AI",
+        description: "A full-stack application providing AI-generated interview prep tailored to specific job descriptions using RAG, Pinecone vector search, and the Groq API.",
+        tech: ["React", "Node.js", "MongoDB", "AI/RAG"],
+        repo: "https://github.com/arbaazbaig-dev/interview_prep",
+        demo: "https://interview-prep-nine-zeta.vercel.app",
+        icon: <Globe className="w-5 h-5" />,
+        color: "from-violet-500",
+        type: "web",
+    },
+    {
         title: "Slayer Gemini AI",
         description: "A specialized Flutter application focusing on seamless AI interaction. It leverages Google's Gemini Pro API for high-speed, intelligent conversations.",
         tech: ["Flutter", "Dart", "Gemini API", "AI/ML"],
@@ -146,9 +156,16 @@ export default function Projects() {
                                                         <Shield className="w-5 h-5" />
                                                     </span>
                                                 )}
-                                                <button className="p-3 rounded-xl bg-white/5 border border-white/5 text-muted-foreground hover:text-primary hover:border-primary/20 transition-all">
-                                                    <ExternalLink className="w-5 h-5" />
-                                                </button>
+                                                {/* @ts-ignore */}
+                                                {project.demo ? (
+                                                    <Link href={project.demo} target="_blank" className="p-3 rounded-xl bg-white/5 border border-white/5 text-muted-foreground hover:text-primary hover:border-primary/20 transition-all">
+                                                        <ExternalLink className="w-5 h-5" />
+                                                    </Link>
+                                                ) : (
+                                                    <button className="p-3 rounded-xl bg-white/5 border border-white/5 text-muted-foreground/30 cursor-not-allowed">
+                                                        <ExternalLink className="w-5 h-5" />
+                                                    </button>
+                                                )}
                                             </div>
                                         </div>
 
@@ -166,7 +183,18 @@ export default function Projects() {
                                                 ))}
                                             </div>
 
-                                            {project.repo ? (
+                                            {/* @ts-ignore */}
+                                            {project.demo ? (
+                                                <MagneticButton>
+                                                    <Link
+                                                        href={project.demo}
+                                                        target="_blank"
+                                                        className="w-full py-5 rounded-2xl bg-white/5 border border-white/5 text-xs font-black tracking-[0.2em] uppercase flex items-center justify-center gap-3 group-hover:bg-primary group-hover:text-background transition-all duration-500 shadow-xl group-hover:shadow-primary/20"
+                                                    >
+                                                        View Live Project <ExternalLink className="w-5 h-5" />
+                                                    </Link>
+                                                </MagneticButton>
+                                            ) : project.repo ? (
                                                 <MagneticButton>
                                                     <Link
                                                         href={project.repo}

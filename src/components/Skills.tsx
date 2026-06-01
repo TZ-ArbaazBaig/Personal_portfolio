@@ -3,12 +3,12 @@
 import React from "react";
 import { motion } from "framer-motion";
 import {
-    Smartphone, Server, FileJson, FileCode2, Terminal, MonitorSmartphone, LayoutTemplate, Flame, Wrench, Layout
+    Smartphone, Server, FileJson, FileCode2, Terminal, MonitorSmartphone, LayoutTemplate, Flame, Wrench, Layout, Database, Shield
 } from "lucide-react";
 import {
     SiFlutter, SiDart, SiFirebase, SiGooglemaps, SiReact,
     SiNextdotjs, SiJavascript, SiHtml5, SiNodedotjs,
-    SiPython, SiMongodb, SiGit, SiAndroidstudio
+    SiPython, SiMongodb, SiGit, SiAndroidstudio, SiTailwindcss, SiExpress
 } from "react-icons/si";
 import { TbApi } from "react-icons/tb";
 import { VscVscode } from "react-icons/vsc";
@@ -36,6 +36,7 @@ const skillCategories = [
             { name: "Next.js", icon: <SiNextdotjs className="w-5 h-5 text-white" /> },
             { name: "JavaScript", icon: <SiJavascript className="w-5 h-5 text-[#F7DF1E]" /> },
             { name: "HTML / CSS", icon: <SiHtml5 className="w-5 h-5 text-[#E34F26]" /> },
+            { name: "Tailwind CSS", icon: <SiTailwindcss className="w-5 h-5 text-[#06B6D4]" /> },
         ]
     },
     {
@@ -48,6 +49,7 @@ const skillCategories = [
             { name: "Python", icon: <SiPython className="w-5 h-5 text-[#3776AB]" /> },
             { name: "REST APIs", icon: <TbApi className="w-5 h-5 text-[#00E676]" /> },
             { name: "MongoDB", icon: <SiMongodb className="w-5 h-5 text-[#47A248]" /> },
+            { name: "Express.js", icon: <SiExpress className="w-5 h-5 text-white" /> },
         ]
     },
     {
@@ -60,6 +62,18 @@ const skillCategories = [
             { name: "Firebase", icon: <SiFirebase className="w-5 h-5 text-[#FFCA28]" /> },
             { name: "Android Studio", icon: <SiAndroidstudio className="w-5 h-5 text-[#3DDC84]" /> },
             { name: "VS Code", icon: <VscVscode className="w-5 h-5 text-[#007ACC]" /> },
+        ]
+    },
+    {
+        title: "AI & Data",
+        icon: <Database className="w-6 h-6" />,
+        color: "from-indigo-500/10 to-violet-500/5",
+        span: "md:col-span-4 lg:col-span-6",
+        skills: [
+            { name: "Pinecone", icon: <Database className="w-5 h-5 text-indigo-400" /> },
+            { name: "Groq API", icon: <Terminal className="w-5 h-5 text-rose-500" /> },
+            { name: "Vector Search", icon: <Server className="w-5 h-5 text-blue-400" /> },
+            { name: "Clerk Auth", icon: <Shield className="w-5 h-5 text-violet-500" /> },
         ]
     }
 ];

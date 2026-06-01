@@ -5,16 +5,17 @@ import { motion, AnimatePresence } from "framer-motion";
 import { MessageSquare, X, Send, Bot, User, Sparkles } from "lucide-react";
 
 const responses: Record<string, string> = {
-    projects: "Slayer Gemini AI: A Flutter-based AI chat application integrating Google's Gemini API.\n\nTask Manager: A Flutter productivity application for scheduling tasks.\n\nCrime Report System: A web-based application for reporting and managing crime reports.",
+    projects: "InterviewPrep AI: A full-stack AI interview preparation platform using RAG and Pinecone.\n\nSlayer Gemini AI: A Flutter-based AI chat application integrating Google's Gemini API.\n\nTask Manager: A Flutter productivity application for scheduling tasks.\n\nCrime Report System: A web-based application for reporting and managing crime reports.",
     slayer: "Slayer Gemini AI is a Flutter-based AI chat application that integrates Google's Gemini API to provide conversational AI functionality similar to ChatGPT.",
     task: "The Task Manager is a Flutter productivity application that allows users to schedule tasks with reminders using native notifications.",
     crime: "The Crime Report System is a web-based platform built with HTML, CSS, and JavaScript that allows users to report crimes and administrators to manage them.",
+    interview: "InterviewPrep AI is a production-ready full-stack application that provides AI-generated interview preparation. It utilizes a RAG system with the Groq API and Pinecone for vector search, along with a modern stack of React, Express, MongoDB, and Clerk.\n\nLive Link: https://interview-prep-nine-zeta.vercel.app\nGitHub: https://github.com/arbaazbaig-dev/interview_prep",
     impact: "Arbaaz has implemented real-world solutions like multi-role OTP authentication, Google Maps integration, scalable architecture using Provider/GetX, and high-performance cross-platform Flutter apps.",
-    skills: "Arbaaz specializes in Flutter, Dart, React/Next.js, Python, PHP, and advanced Gemini API integration.",
+    skills: "Arbaaz specializes in Flutter, Dart, React/Next.js, Tailwind CSS, Node.js/Express, Python, PHP, and advanced AI integrations including Gemini API, Pinecone, and RAG vector search.",
     experience: "Flutter Developer at ThetaZero Pvt Ltd (Feb 2025 – Present) and Software Developer Intern at Incepta Solutions, Canada (Summer 2024).",
     github: "You can explore Arbaaz's projects on GitHub: https://github.com/TZ-ArbaazBaig",
     contact: "You can reach Arbaaz via the contact form, LinkedIn, or email at arbaazbaig98@gmail.com.",
-    default: "I can answer questions about Arbaaz's projects, skills, or professional experience. Try asking about the 'Task Manager' or 'Slayer Gemini AI'.",
+    default: "I can answer questions about Arbaaz's projects, skills, or professional experience. Try asking about 'InterviewPrep AI', 'Task Manager', or 'Slayer Gemini AI'.",
 };
 
 export default function AIChatbot() {
@@ -79,6 +80,8 @@ export default function AIChatbot() {
                 reply = responses.task;
             } else if (msg.includes("crime") || msg.includes("report")) {
                 reply = responses.crime;
+            } else if (msg.includes("interview") || msg.includes("prep")) {
+                reply = responses.interview;
             } else if (msg.includes("impact") || msg.includes("contribution") || msg.includes("achieve")) {
                 reply = responses.impact;
             } else if (msg.includes("github") || msg.includes("link") || msg.includes("repo") || msg.includes("source")) {

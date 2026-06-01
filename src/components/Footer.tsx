@@ -31,13 +31,13 @@ export default function Footer() {
                             Flutter Developer crafting high-performance mobile applications and
                             intelligent digital experiences.
                         </p>
-                        <div className="flex items-center gap-6">
-                            <Link href="https://github.com/TZ-ArbaazBaig" target="_blank" className="text-muted-foreground hover:text-primary transition-colors">
+                        <div className="flex items-center gap-6 relative z-20">
+                            <a href="https://github.com/TZ-ArbaazBaig" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary transition-colors">
                                 <Github className="w-5 h-5" />
-                            </Link>
-                            <Link href="https://www.linkedin.com/in/arbaaz-baig-84b0782a6/" target="_blank" className="text-muted-foreground hover:text-primary transition-colors">
+                            </a>
+                            <a href="https://www.linkedin.com/in/arbaaz-baig-84b0782a6/" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary transition-colors">
                                 <Linkedin className="w-5 h-5" />
-                            </Link>
+                            </a>
                         </div>
                     </div>
 

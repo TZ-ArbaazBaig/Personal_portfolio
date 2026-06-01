@@ -14,12 +14,12 @@ const COMMANDS = {
     skills: (
         <div className="grid grid-cols-2 gap-x-8 gap-y-2 mt-2">
             <div className="text-primary">Flutter / Dart</div>
-            <div className="text-primary">React / Next.js</div>
-            <div className="text-accent">Python / AI</div>
-            <div className="text-muted-foreground">Firebase / Cloud</div>
+            <div className="text-primary">React / Next.js / Tailwind</div>
+            <div className="text-accent">Python / Node.js</div>
+            <div className="text-muted-foreground">AI / RAG / Pinecone</div>
         </div>
     ),
-    projects: "Featured: Slayer Gemini AI, Task Manager. (Explore the projects section above for more details)",
+    projects: "Featured: InterviewPrep AI, Slayer Gemini AI, Task Manager. (Explore the projects section above for more details)",
     experience: "Flutter Developer, Software Developer Intern",
     impact: "• Production Mobile Apps (Flutter/Dart)\n• Authentication & Security (OTP/Admin Workflows)\n• Map Integration (Google Maps API)\n• Performance Optimization (60FPS)",
     github: "github.com/TZ-ArbaazBaig",
