@@ -2,38 +2,44 @@
 
 import React from "react";
 import { motion } from "framer-motion";
-import { ShieldCheck, Zap, Database, MapPin, Gauge } from "lucide-react";
+import { ShieldCheck, Zap, Database, MapPin, Gauge, Layers } from "lucide-react";
 
 const architectures = [
     {
-        title: "Authentication System",
-        description: "Implemented multi-role authentication with OTP verification and admin approval workflow for enterprise-grade security.",
+        title: "Microservices & API Gateway",
+        description: "Engineered distributed Node.js/Express TypeScript services (Auth, User, Project, Billing, Report) orchestrated behind Kong API Gateway and Docker.",
+        icon: <Layers className="w-8 h-8 text-cyan-400" />,
+        tags: ["Kong Gateway", "Awilix DI", "Docker"],
+    },
+    {
+        title: "Authentication & SSO",
+        description: "Implemented Azure AD / MSAL SSO, JWT authentication, and multi-role OTP verification with admin approval workflows.",
         icon: <ShieldCheck className="w-8 h-8 text-primary" />,
-        tags: ["Firebase Auth", "Role-Based Access", "OTP"],
+        tags: ["MSAL SSO", "JWT", "Firebase Auth"],
+    },
+    {
+        title: "Financial & Billing Pipelines",
+        description: "Built enterprise timesheet, pre-invoicing, supplier rate card, and P&L / cross-margin reporting workflows with Excel/CSV export.",
+        icon: <Database className="w-8 h-8 text-blue-500" />,
+        tags: ["MongoDB", "Zoho APIs", "Reporting"],
     },
     {
         title: "Dynamic API Modules",
-        description: "Built REST API–driven state-city dropdown modules with intelligent state reset handling and optimized caching.",
+        description: "Built TanStack React Query data layers and REST API–driven modules with intelligent state reset handling and optimized caching.",
         icon: <Zap className="w-8 h-8 text-amber-500" />,
-        tags: ["RESTful", "Dynamic Logic", "State Management"],
+        tags: ["RESTful", "React Query", "State Management"],
     },
     {
-        title: "Real-Time Data",
-        description: "Integrated Firebase Firestore for real-time synchronization and secure file management across multiple platforms.",
-        icon: <Database className="w-8 h-8 text-blue-500" />,
-        tags: ["Firestore", "Real-time", "Cloud Storage"],
-    },
-    {
-        title: "Location Services",
-        description: "Implemented Google Maps API for geolocation tracking, proximity-based searches, and location-based features.",
+        title: "Location & Cloud Storage",
+        description: "Integrated Google Maps SDK for geolocation tracking alongside Azure Blob Storage and Firebase Storage for secure file workflows.",
         icon: <MapPin className="w-8 h-8 text-rose-500" />,
-        tags: ["Google Maps", "Geolocation", "Tracking"],
+        tags: ["Google Maps", "Azure Blob", "Firestore"],
     },
     {
-        title: "Performance",
-        description: "Reduced unnecessary widget rebuilds using efficient state management and optimized widget trees for 60fps performance.",
+        title: "Clean Architecture & 60fps",
+        description: "Applied Clean Architecture, Repository Pattern, and optimized state management across React and Flutter applications.",
         icon: <Gauge className="w-8 h-8 text-emerald-500" />,
-        tags: ["Optimization", "60 FPS", "State Efficiency"],
+        tags: ["Clean Arch.", "Provider", "Performance"],
     },
 ];
 

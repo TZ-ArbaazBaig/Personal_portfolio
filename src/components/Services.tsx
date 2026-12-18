@@ -21,8 +21,8 @@ const services = [
         icon: <BrainCircuit className="w-8 h-8 text-secondary" />,
     },
     {
-        title: "Backend API Development",
-        description: "Designing scalable, secure, and efficient RESTful APIs and cloud architectures for mobile and web systems.",
+        title: "Backend & Microservices",
+        description: "Designing scalable, secure RESTful APIs, Node.js microservices, and Dockerized architectures for enterprise web and mobile systems.",
         icon: <Server className="w-8 h-8 text-accent" />,
     },
     {

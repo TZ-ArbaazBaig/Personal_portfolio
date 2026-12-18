@@ -8,7 +8,7 @@ import MagneticButton from "./MagneticButton";
 
 export default function Hero() {
     return (
-        <section className="relative min-h-screen flex items-center pt-20 overflow-hidden">
+        <section id="about" className="relative min-h-screen flex items-center pt-20 overflow-hidden">
             <div className="container-tight z-20">
                 <div className="flex flex-col items-center text-center">
                     <div className="max-w-4xl mx-auto text-center">
@@ -40,7 +40,7 @@ export default function Hero() {
                             transition={{ duration: 0.8, delay: 0.2 }}
                             className="text-lg md:text-2xl text-muted-foreground leading-relaxed mb-12 max-w-2xl mx-auto font-medium"
                         >
-                            Flutter Developer crafting <span className="text-foreground">high-performance</span> applications and <span className="text-foreground">intelligent</span> digital experiences.
+                            Software Engineer building <span className="text-foreground">enterprise full-stack</span> web platforms, <span className="text-foreground">microservices</span>, and cross-platform mobile apps.
                         </motion.p>
                     </div>
 

@@ -5,17 +5,18 @@ import { motion, AnimatePresence } from "framer-motion";
 import { MessageSquare, X, Send, Bot, User, Sparkles } from "lucide-react";
 
 const responses: Record<string, string> = {
-    projects: "InterviewPrep AI: A full-stack AI interview preparation platform using RAG and Pinecone.\n\nSlayer Gemini AI: A Flutter-based AI chat application integrating Google's Gemini API.\n\nTask Manager: A Flutter productivity application for scheduling tasks.\n\nCrime Report System: A web-based application for reporting and managing crime reports.",
+    projects: "InterviewPrep AI (Web & Mobile): A full-stack web platform and Flutter mobile app providing AI interview prep using RAG, Pinecone, and Groq.\n\nSlayer Gemini AI: A Flutter-based AI chat application integrating Google's Gemini API.\n\nTask Manager: A Flutter productivity application for scheduling tasks.\n\nCrime Report System: A web-based application for reporting and managing crime reports.",
+    ladera: "At Ladera Technology (Aug 2026 – Present), Arbaaz works as a Software Engineer on an enterprise resource allocation, billing, and financial reporting platform built with React 19, TypeScript, MUI, PrimeReact, React Query, Node.js, Express, MongoDB, Kong API Gateway, and Docker across Auth, User, Project, Billing, Target, and Report microservices.",
     slayer: "Slayer Gemini AI is a Flutter-based AI chat application that integrates Google's Gemini API to provide conversational AI functionality similar to ChatGPT.",
     task: "The Task Manager is a Flutter productivity application that allows users to schedule tasks with reminders using native notifications.",
     crime: "The Crime Report System is a web-based platform built with HTML, CSS, and JavaScript that allows users to report crimes and administrators to manage them.",
-    interview: "InterviewPrep AI is a production-ready full-stack application that provides AI-generated interview preparation. It utilizes a RAG system with the Groq API and Pinecone for vector search, along with a modern stack of React, Express, MongoDB, and Clerk.\n\nLive Link: https://interview-prep-nine-zeta.vercel.app\nGitHub: https://github.com/arbaazbaig-dev/interview_prep",
-    impact: "Arbaaz has implemented real-world solutions like multi-role OTP authentication, Google Maps integration, scalable architecture using Provider/GetX, and high-performance cross-platform Flutter apps.",
-    skills: "Arbaaz specializes in Flutter, Dart, React/Next.js, Tailwind CSS, Node.js/Express, Python, PHP, and advanced AI integrations including Gemini API, Pinecone, and RAG vector search.",
-    experience: "Flutter Developer at ThetaZero Pvt Ltd (Feb 2025 – Present) and Software Developer Intern at Incepta Solutions, Canada (Summer 2024).",
+    interview: "InterviewPrep AI is a full-stack web platform and Flutter mobile app that provides AI-generated interview preparation and answer evaluation. It utilizes a RAG system with the Groq API and Pinecone for vector search, along with React, Express, MongoDB, Flutter, and Clerk.\n\nLive Web Link: https://interview-prep-nine-zeta.vercel.app\nGitHub: https://github.com/arbaazbaig-dev/interview_prep",
+    impact: "Arbaaz has delivered enterprise microservices (User, Project, Billing, Report, Auth), finance/invoicing/P&L workflows, Azure AD (MSAL) SSO, multi-role OTP/JWT authentication, Google Maps integration, and high-performance React and Flutter applications.",
+    skills: "Arbaaz specializes in React.js, TypeScript, Next.js, Material UI, PrimeReact, React Query, Node.js, Express.js, MongoDB, MySQL, Microservices, Kong API Gateway, Docker, Flutter, Dart, and AI integrations (Gemini API, Groq, Pinecone, RAG).",
+    experience: "Software Engineer — Full Stack Applications at Ladera Technology (Aug 2026 – Present), Software Developer — Mobile & Full Stack Applications at ThetaZero Pvt Ltd (Feb 2025 – Apr 2026), and Software Developer Intern at Incepta Solutions, Canada (Summer 2024).",
     github: "You can explore Arbaaz's projects on GitHub: https://github.com/TZ-ArbaazBaig",
     contact: "You can reach Arbaaz via the contact form, LinkedIn, or email at arbaazbaig98@gmail.com.",
-    default: "I can answer questions about Arbaaz's projects, skills, or professional experience. Try asking about 'InterviewPrep AI', 'Task Manager', or 'Slayer Gemini AI'.",
+    default: "I can answer questions about Arbaaz's work at Ladera Technology, projects (like InterviewPrep AI Web & Mobile), skills, or experience. Try asking about 'Ladera', 'InterviewPrep AI', 'skills', or 'experience'.",
 };
 
 export default function AIChatbot() {
@@ -74,6 +75,8 @@ export default function AIChatbot() {
 
             if (msg.includes("hi") || msg.includes("hello") || msg.includes("hey")) {
                 reply = "Hello! How can I help you today?";
+            } else if (msg.includes("ladera") || msg.includes("microservice") || msg.includes("billing")) {
+                reply = responses.ladera;
             } else if (msg.includes("slayer") || msg.includes("gemini")) {
                 reply = responses.slayer;
             } else if (msg.includes("task") || msg.includes("manager")) {

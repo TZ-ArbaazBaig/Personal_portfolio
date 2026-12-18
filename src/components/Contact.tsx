@@ -55,7 +55,7 @@ export default function Contact() {
                             </h2>
                             <p className="text-lg text-muted-foreground mb-8 max-w-md leading-relaxed">
                                 Whether you have a specific project in mind or just want to
-                                discuss the future of mobile tech, I'm always open to connecting.
+                                discuss full-stack, microservices, or mobile engineering, I'm always open to connecting.
                             </p>
 
                             <div className="space-y-10">

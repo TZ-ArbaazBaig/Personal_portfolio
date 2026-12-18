@@ -14,8 +14,8 @@ const firaCode = Fira_Code({
 });
 
 export const metadata: Metadata = {
-  title: "Arbaaz Baig | Flutter Developer & AI Solutions Architect",
-  description: "Crafting high-performance mobile applications and intelligent digital experiences with Flutter and AI.",
+  title: "Arbaaz Baig | Software Engineer · Full Stack & Mobile Developer",
+  description: "Software Engineer building enterprise full-stack web applications, microservices, and cross-platform mobile apps with React.js, TypeScript, Node.js, and Flutter.",
 };
 
 export default function RootLayout({

@@ -42,7 +42,7 @@ export default function Navbar() {
             </div>
             <div className="flex flex-col">
               <span className="text-sm font-black tracking-widest uppercase leading-none">ARBAAZ BAIG</span>
-              <span className="text-[9px] font-mono text-primary tracking-[0.3em] uppercase mt-1">Mobile Arch.</span>
+              <span className="text-[9px] font-mono text-primary tracking-[0.3em] uppercase mt-1">Full Stack · Mobile</span>
             </div>
           </Link>
 

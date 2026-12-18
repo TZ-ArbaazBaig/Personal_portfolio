@@ -2,41 +2,48 @@
 
 import React from "react";
 import { motion } from "framer-motion";
-import { Smartphone, ShieldCheck, Map, Database, Zap, ArrowUpRight } from "lucide-react";
+import { Smartphone, ShieldCheck, Map, Database, Zap, Layers } from "lucide-react";
 import TiltCard from "./TiltCard";
 
 const impacts = [
     {
+        title: "Enterprise Microservices Platform",
+        description: "Delivered features across User, Job, Project, Billing, Target, and Report microservices behind Kong API Gateway in Dockerized environments.",
+        icon: <Layers className="w-6 h-6" />,
+        color: "text-cyan-500",
+        bg: "bg-cyan-500/10",
+    },
+    {
+        title: "Billing, Invoicing & Reporting",
+        description: "Built workflows for timesheets, project pre-invoicing, supplier rate cards, and P&L / Cross-Margin / Bench Cost reporting with Excel/CSV pipelines.",
+        icon: <Database className="w-6 h-6" />,
+        color: "text-purple-500",
+        bg: "bg-purple-500/10",
+    },
+    {
         title: "Production Mobile Applications",
-        description: "Developed and maintained cross-platform Flutter applications used in real environments. Built scalable architecture using Provider and GetX for efficient state management.",
+        description: "Developed and maintained cross-platform Flutter applications using Clean Architecture, Provider, and GetX for scalable state management.",
         icon: <Smartphone className="w-6 h-6" />,
         color: "text-blue-500",
         bg: "bg-blue-500/10",
     },
     {
         title: "Authentication & Security",
-        description: "Implemented multi-role authentication with OTP verification and admin approval workflow. Integrated Firebase Authentication and secure file uploads using Firebase Storage.",
+        description: "Implemented Azure AD / MSAL SSO, JWT authentication, multi-role OTP verification, and admin approval workflows across web and mobile apps.",
         icon: <ShieldCheck className="w-6 h-6" />,
         color: "text-emerald-500",
         bg: "bg-emerald-500/10",
     },
     {
         title: "Location & Map Integration",
-        description: "Implemented Google Maps API to enable geolocation tracking and location-based services in real-world mobile solutions.",
+        description: "Implemented Google Maps SDK to enable geolocation tracking and location-based services in real-world mobile solutions.",
         icon: <Map className="w-6 h-6" />,
         color: "text-amber-500",
         bg: "bg-amber-500/10",
     },
     {
-        title: "Dynamic Data Systems",
-        description: "Designed API-driven state-city dropdown modules with intelligent state reset handling for complex user registration flows.",
-        icon: <Database className="w-6 h-6" />,
-        color: "text-purple-500",
-        bg: "bg-purple-500/10",
-    },
-    {
-        title: "Performance Optimization",
-        description: "Reduced unnecessary widget rebuilds by optimizing state management and widget tree structure, ensuring fluid 60FPS experiences.",
+        title: "Performance & Frontend Architecture",
+        description: "Built reusable React + TypeScript (MUI / PrimeReact / React Query) tables and optimized Flutter widget trees for fluid 60FPS experiences.",
         icon: <Zap className="w-6 h-6" />,
         color: "text-rose-500",
         bg: "bg-rose-500/10",

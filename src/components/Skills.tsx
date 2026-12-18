@@ -3,12 +3,11 @@
 import React from "react";
 import { motion } from "framer-motion";
 import {
-    Smartphone, Server, FileJson, FileCode2, Terminal, MonitorSmartphone, LayoutTemplate, Flame, Wrench, Layout, Database, Shield
+    Smartphone, Server, Terminal, Wrench, Layout, Database, Shield, Code2, Layers, Container, KeyRound, Workflow
 } from "lucide-react";
 import {
     SiFlutter, SiDart, SiFirebase, SiGooglemaps, SiReact,
-    SiNextdotjs, SiJavascript, SiHtml5, SiNodedotjs,
-    SiPython, SiMongodb, SiGit, SiAndroidstudio, SiTailwindcss, SiExpress
+    SiNextdotjs, SiNodedotjs, SiMongodb, SiGit, SiTailwindcss, SiExpress
 } from "react-icons/si";
 import { TbApi } from "react-icons/tb";
 import { VscVscode } from "react-icons/vsc";
@@ -31,49 +30,57 @@ const skillCategories = [
         icon: <Layout className="w-6 h-6" />,
         color: "from-violet-500/10 to-fuchsia-500/5",
         span: "md:col-span-2 lg:col-span-3",
+        cols: "grid-cols-2 sm:grid-cols-3",
         skills: [
-            { name: "React", icon: <SiReact className="w-5 h-5 text-[#61DAFB]" /> },
+            { name: "React 19", icon: <SiReact className="w-5 h-5 text-[#61DAFB]" /> },
+            { name: "TypeScript", icon: <Code2 className="w-5 h-5 text-[#3178C6]" /> },
             { name: "Next.js", icon: <SiNextdotjs className="w-5 h-5 text-white" /> },
-            { name: "JavaScript", icon: <SiJavascript className="w-5 h-5 text-[#F7DF1E]" /> },
-            { name: "HTML / CSS", icon: <SiHtml5 className="w-5 h-5 text-[#E34F26]" /> },
+            { name: "Material UI", icon: <Layers className="w-5 h-5 text-[#007FFF]" /> },
+            { name: "React Query", icon: <Workflow className="w-5 h-5 text-[#FF4154]" /> },
             { name: "Tailwind CSS", icon: <SiTailwindcss className="w-5 h-5 text-[#06B6D4]" /> },
         ]
     },
     {
-        title: "Backend & APIs",
+        title: "Backend & Microservices",
         icon: <Server className="w-6 h-6" />,
         color: "from-emerald-500/10 to-teal-500/5",
         span: "md:col-span-4 lg:col-span-4",
+        cols: "grid-cols-2 sm:grid-cols-3",
         skills: [
             { name: "Node.js", icon: <SiNodedotjs className="w-5 h-5 text-[#339933]" /> },
-            { name: "Python", icon: <SiPython className="w-5 h-5 text-[#3776AB]" /> },
-            { name: "REST APIs", icon: <TbApi className="w-5 h-5 text-[#00E676]" /> },
-            { name: "MongoDB", icon: <SiMongodb className="w-5 h-5 text-[#47A248]" /> },
             { name: "Express.js", icon: <SiExpress className="w-5 h-5 text-white" /> },
+            { name: "MongoDB", icon: <SiMongodb className="w-5 h-5 text-[#47A248]" /> },
+            { name: "MySQL", icon: <Database className="w-5 h-5 text-[#4479A1]" /> },
+            { name: "REST APIs", icon: <TbApi className="w-5 h-5 text-[#00E676]" /> },
+            { name: "Microservices", icon: <Layers className="w-5 h-5 text-emerald-400" /> },
         ]
     },
     {
-        title: "Tools & Platforms",
+        title: "Tools & DevOps",
         icon: <Wrench className="w-6 h-6" />,
         color: "from-orange-500/10 to-amber-500/5",
         span: "md:col-span-4 lg:col-span-2",
+        cols: "grid-cols-2",
         skills: [
+            { name: "Docker", icon: <Container className="w-5 h-5 text-[#2496ED]" /> },
             { name: "Git", icon: <SiGit className="w-5 h-5 text-[#F05032]" /> },
-            { name: "Firebase", icon: <SiFirebase className="w-5 h-5 text-[#FFCA28]" /> },
-            { name: "Android Studio", icon: <SiAndroidstudio className="w-5 h-5 text-[#3DDC84]" /> },
+            { name: "Kong Gateway", icon: <Server className="w-5 h-5 text-amber-400" /> },
             { name: "VS Code", icon: <VscVscode className="w-5 h-5 text-[#007ACC]" /> },
         ]
     },
     {
-        title: "AI & Data",
+        title: "AI, Auth & Architecture",
         icon: <Database className="w-6 h-6" />,
         color: "from-indigo-500/10 to-violet-500/5",
         span: "md:col-span-4 lg:col-span-6",
+        cols: "grid-cols-2 md:grid-cols-3",
         skills: [
             { name: "Pinecone", icon: <Database className="w-5 h-5 text-indigo-400" /> },
-            { name: "Groq API", icon: <Terminal className="w-5 h-5 text-rose-500" /> },
-            { name: "Vector Search", icon: <Server className="w-5 h-5 text-blue-400" /> },
+            { name: "Groq & Gemini", icon: <Terminal className="w-5 h-5 text-rose-500" /> },
+            { name: "RAG Search", icon: <Server className="w-5 h-5 text-blue-400" /> },
+            { name: "JWT & MSAL SSO", icon: <KeyRound className="w-5 h-5 text-violet-400" /> },
             { name: "Clerk Auth", icon: <Shield className="w-5 h-5 text-violet-500" /> },
+            { name: "Clean Arch.", icon: <Layers className="w-5 h-5 text-cyan-400" /> },
         ]
     }
 ];
@@ -91,7 +98,7 @@ export default function Skills() {
                     </p>
                 </div>
 
-                <div className="grid grid-cols-1 md:grid-cols-4 lg:grid-cols-6 gap-6 auto-rows-[140px]">
+                <div className="grid grid-cols-1 md:grid-cols-4 lg:grid-cols-6 gap-6 auto-rows-[minmax(140px,auto)]">
                     {skillCategories.map((category, idx) => (
                         <motion.div
                             key={category.title}
@@ -112,7 +119,7 @@ export default function Skills() {
                                 <h3 className="text-xl md:text-2xl font-bold tracking-tight">{category.title}</h3>
                             </div>
 
-                            <div className="grid grid-cols-2 gap-3 mt-auto relative z-10">
+                            <div className={`grid ${"cols" in category && category.cols ? category.cols : "grid-cols-2"} gap-3 mt-auto relative z-10`}>
                                 {category.skills.map(skill => (
                                     <div key={skill.name} className="flex items-center gap-3 p-3 md:p-4 rounded-2xl bg-white/5 border border-white/5 hover:bg-white/10 hover:border-white/20 hover:shadow-lg hover:-translate-y-1 transition-all duration-300 group/badge cursor-default">
                                         <div className="p-2 rounded-xl bg-black/20 group-hover/badge:bg-black/40 transition-colors">

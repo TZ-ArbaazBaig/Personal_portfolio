@@ -58,7 +58,7 @@ export default function Stats() {
     const stats = [
         { value: githubStats.repos, label: "GitHub Repositories" },
         { value: githubStats.stars, label: "Total Stars" },
-        { value: 8, label: "Technologies" },
+        { value: 15, label: "Technologies" },
         { value: 1, label: "1+ Years Experience" },
     ];
 

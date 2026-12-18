@@ -28,8 +28,8 @@ export default function Footer() {
                             <span className="text-sm font-black tracking-widest uppercase leading-none">ARBAAZ BAIG</span>
                         </Link>
                         <p className="text-muted-foreground max-w-xs leading-relaxed text-sm mb-8">
-                            Flutter Developer crafting high-performance mobile applications and
-                            intelligent digital experiences.
+                            Software Engineer crafting scalable enterprise web platforms,
+                            microservices, and high-performance mobile applications.
                         </p>
                         <div className="flex items-center gap-6 relative z-20">
                             <a href="https://github.com/TZ-ArbaazBaig" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary transition-colors">

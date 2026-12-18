@@ -10,18 +10,18 @@ type LogEntry = {
 };
 
 const COMMANDS = {
-    whoami: "Arbaaz Baig – Flutter Developer focused on building scalable mobile applications and AI-powered tools.",
+    whoami: "Arbaaz Baig – Software Engineer building enterprise full-stack web apps, microservices, and cross-platform Flutter applications.",
     skills: (
         <div className="grid grid-cols-2 gap-x-8 gap-y-2 mt-2">
-            <div className="text-primary">Flutter / Dart</div>
-            <div className="text-primary">React / Next.js / Tailwind</div>
-            <div className="text-accent">Python / Node.js</div>
-            <div className="text-muted-foreground">AI / RAG / Pinecone</div>
+            <div className="text-primary">React 19 / TypeScript / Next.js</div>
+            <div className="text-primary">Node.js / Express / Microservices</div>
+            <div className="text-accent">MongoDB / MySQL / Docker / Kong</div>
+            <div className="text-muted-foreground">Flutter / Dart / AI & RAG</div>
         </div>
     ),
-    projects: "Featured: InterviewPrep AI, Slayer Gemini AI, Task Manager. (Explore the projects section above for more details)",
-    experience: "Flutter Developer, Software Developer Intern",
-    impact: "• Production Mobile Apps (Flutter/Dart)\n• Authentication & Security (OTP/Admin Workflows)\n• Map Integration (Google Maps API)\n• Performance Optimization (60FPS)",
+    projects: "Featured: InterviewPrep AI (Web & Mobile), Slayer Gemini AI, Task Manager, Crime Report System. (Explore the projects section above)",
+    experience: "Software Engineer @ Ladera Technology (Aug 2026 – Present) | Software Developer @ ThetaZero (Feb 2025 – Apr 2026) | Intern @ Incepta Solutions",
+    impact: "• Enterprise Microservices (Auth, User, Project, Billing, Report)\n• Finance, Invoicing, Timesheets & P&L Reporting\n• Production Mobile Apps (Flutter/Dart)\n• Auth & SSO (Azure AD MSAL, JWT, OTP)",
     github: "github.com/TZ-ArbaazBaig",
     contact: "arbaazbaig98@gmail.com",
     clear: "",
